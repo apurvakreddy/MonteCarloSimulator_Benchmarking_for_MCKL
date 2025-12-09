@@ -187,8 +187,8 @@ class SamplingDistribution
         std::basic_istream<CharT, Traits> &is, distribution_type &dist)
     {
         is >> std::ws >> dist.param_;
-        if (is)
-            dist.reset();
+        // if (is)
+        //     dist.reset();
 
         return is;
     }

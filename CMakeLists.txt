@@ -29,7 +29,8 @@
 #  POSSIBILITY OF SUCH DAMAGE.
 # ============================================================================
 
-cmake_minimum_required(VERSION 2.8.4)
+cmake_minimum_required(VERSION 3.10)
+cmake_policy(VERSION 3.10)
 
 ##############################################################################
 # Disable in source build

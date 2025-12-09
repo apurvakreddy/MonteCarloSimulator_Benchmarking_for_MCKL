@@ -7,6 +7,15 @@ It was originally developed for the purpose of parallel implementation of SMC
 algorithms. But it now supports other algorithms as well. The library provides
 basic building blocks for implementing parallelizable Monte Carlo algorithms.
 
+## Fork status
+
+- This repository is a fork of [`zhouyan/MCKL`](https://github.com/zhouyan/MCKL) kept under the
+  original BSD 2-Clause license.
+- Modified and extended for MonteCarloSimulator benchmarking by apurvakreddy (2024).
+- Additions include new integration, option-pricing, and pi examples plus supporting build/doc
+  updates (CMake/Doxygen and sampling distribution tweaks). All changes remain under the same BSD
+  2-Clause terms.
+
 # Installation
 
 This is a header only template C++ library. To install the library just move
